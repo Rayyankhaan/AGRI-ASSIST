@@ -1,63 +1,140 @@
-# AGRI-ASSIST
+# 🌱 AGRI-ASSIST
 
-AGRI-ASSIST is an AI-assisted agriculture guidance application built with Next.js, React, TypeScript, and Genkit. It brings several farmer-oriented recommendation and information workflows into one web interface.
+An AI-assisted agriculture guidance platform that brings crop recommendations, fertilizer guidance, plant disease detection, soil insights, and weather information into one farmer-focused web application.
 
-## Features
+---
 
-- Crop recommendations with image-supported results.
-- Fertilizer recommendation workflow.
-- Image-based plant disease detection.
-- Soil guidance.
-- Weather-based alerts.
-- Form-driven user interface with reusable UI components.
+## 🚀 Features
 
-AI recommendations are informational and should be validated against local agricultural conditions and expert advice before being used for crop, pesticide, or fertilizer decisions.
+- **Crop Recommendations** — Get crop suggestions based on the information supplied to the application.
+- **Plant Disease Detection** — Submit plant images for AI-assisted disease analysis.
+- **Fertilizer Guidance** — Explore fertilizer recommendations through an AI-powered workflow.
+- **Soil Guidance** — Access soil-related information to support agricultural planning.
+- **Weather Insights** — View weather-oriented guidance and alerts.
+- **Modern Web Interface** — Responsive forms, reusable components, and clear result views.
 
-## Technology
+> **Important:** AI-generated agricultural guidance is informational. Confirm crop, disease, fertilizer, and treatment decisions with local agricultural experts and region-specific recommendations before acting.
 
-- Next.js App Router and React
-- TypeScript
-- Genkit with Google AI integration
-- Firebase dependencies
-- Tailwind CSS and Radix UI components
-- Zod and React Hook Form
+---
 
-## Getting started
+## 🧰 Tech Stack
 
-Requirements: Node.js and npm.
+- **Framework:** Next.js 16 (App Router)
+- **UI:** React 18
+- **Language:** TypeScript
+- **AI Workflows:** Genkit 1.x
+- **AI Integration:** Google AI through Genkit
+- **Backend Services:** Firebase dependencies
+- **Styling:** Tailwind CSS 3
+- **UI Components:** Radix UI
+- **Validation & Forms:** Zod and React Hook Form
+- **Charts:** Recharts
+
+---
+
+## 📁 Project Structure
+
+```
+AGRI-ASSIST/
+├── docs/                    # Project documentation
+├── src/
+│   ├── app/                 # Next.js routes, layouts, and pages
+│   ├── ai/
+│   │   ├── flows/           # Crop, fertilizer, disease, soil, weather AI flows
+│   │   └── genkit.ts        # Genkit configuration
+│   └── components/
+│       ├── app/             # Application forms and result components
+│       └── ui/              # Reusable UI components
+├── package.json
+└── ...
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+### Prerequisites
+
+- Node.js compatible with the installed Next.js version
+- npm
+- Google AI credentials for the Genkit integration
+
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/Rayyankhaan/AGRI-ASSIST.git
 cd AGRI-ASSIST
+```
+
+### 2. Install dependencies
+
+```bash
 npm install
 ```
 
-Configure the environment required by the Genkit Google AI integration, then run:
+### 3. Configure environment
+
+Add the credentials and configuration required by the Google AI / Genkit integration to your local environment. Keep secrets out of source control.
+
+### 4. Start the development server
 
 ```bash
 npm run dev
 ```
 
-The development script uses port 9002. Open http://localhost:9002.
+Open [http://localhost:9002](http://localhost:9002).
 
-## Useful scripts
+---
 
-- npm run dev — start the Next.js development server
-- npm run genkit:dev — start the Genkit development flow environment
-- npm run genkit:watch — start Genkit with file watching
-- npm run build — create a production build
-- npm run start — run the production server
-- npm run typecheck — run TypeScript checks
+## 🛠️ Available Commands
 
-## Project structure
+| Command | Description |
+|---|---|
+| `npm run dev` | Start Next.js development server on port 9002 |
+| `npm run genkit:dev` | Start the Genkit development flow environment |
+| `npm run genkit:watch` | Start Genkit with file watching |
+| `npm run build` | Create a production build |
+| `npm run start` | Run the production server |
+| `npm run typecheck` | Run TypeScript checks |
 
-- src/app — Next.js routes and layouts
-- src/ai/flows — crop, fertilizer, disease, soil, and weather AI flows
-- src/ai/genkit.ts — Genkit configuration
-- src/components/app — application forms and result components
-- src/components/ui — reusable interface components
-- docs — project documentation
+---
 
-## Configuration and safety
+## 🧠 AI Workflows
 
-Do not commit API keys or populated environment files. Review generated recommendations, especially those involving plant disease, fertilizer quantities, and weather-sensitive actions. This project does not replace local agronomy expertise.
+The AI workflow layer is organized under `src/ai/flows`. It contains the agriculture-focused flows for crop recommendations, fertilizer guidance, plant disease analysis, soil guidance, and weather-related insights.
+
+The Genkit configuration is maintained in `src/ai/genkit.ts`.
+
+---
+
+## 🌐 Deployment
+
+AGRI-ASSIST is a Next.js application and can be deployed to a platform that supports Next.js, such as Vercel.
+
+1. Push the project to your GitHub account.
+2. Import the repository into your deployment platform.
+3. Configure the required Google AI and application environment variables in the platform dashboard.
+4. Build and deploy the application.
+5. Test each AI workflow in the deployed environment.
+
+Deployment requires valid credentials and correctly configured external services.
+
+---
+
+## 🔐 Security & Responsible Use
+
+- Never commit API keys, service credentials, or populated environment files.
+- Keep private credentials on the server side.
+- Treat uploaded images and user-provided information as untrusted input.
+- Validate AI-generated results before presenting them as actionable guidance.
+- Do not use this application as a replacement for local agronomy expertise.
+
+---
+
+## 🤝 Contributing
+
+Issues, suggestions, and pull requests are welcome. For significant changes, describe the proposed update and its expected impact before submitting a pull request.
+
+---
+
+Built with 🌱 to make AI-assisted agricultural information more accessible.
