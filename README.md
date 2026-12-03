@@ -1,85 +1,63 @@
-This is a NextJS starter in Firebase Studio.
+# AGRI-ASSIST
 
-To get started, take a look at src/app/page.tsx.
+AGRI-ASSIST is an AI-assisted agriculture guidance application built with Next.js, React, TypeScript, and Genkit. It brings several farmer-oriented recommendation and information workflows into one web interface.
 
+## Features
 
-# 🌾 AGRI-ASSIST  
-### Smart Crop Advisory System for Farmers
+- Crop recommendations with image-supported results.
+- Fertilizer recommendation workflow.
+- Image-based plant disease detection.
+- Soil guidance.
+- Weather-based alerts.
+- Form-driven user interface with reusable UI components.
 
-AGRI-ASSIST is an AI-powered web application that helps farmers make data-driven agricultural decisions.  
-It provides crop recommendations, soil guidance, weather-based alerts, fertilizer suggestions, and AI-powered disease detection.
+AI recommendations are informational and should be validated against local agricultural conditions and expert advice before being used for crop, pesticide, or fertilizer decisions.
 
----
+## Technology
 
-## 🚀 Features
+- Next.js App Router and React
+- TypeScript
+- Genkit with Google AI integration
+- Firebase dependencies
+- Tailwind CSS and Radix UI components
+- Zod and React Hook Form
 
-- 🌱 Crop Recommendation based on soil & climate
-- 🧪 Soil Guidance System
-- 🌦 Weather-Based Alerts
-- 🧴 Fertilizer Recommendation
-- 🐛 Image-Based Disease Detection
-- 🤖 AI-powered advisory workflows
-- 📱 Responsive & farmer-friendly UI
+## Getting started
 
----
-
-## 🛠 Tech Stack
-
-| Layer        | Technology |
-|-------------|------------|
-| Frontend    | Next.js, React, TypeScript, Tailwind CSS |
-| Backend     | Next.js Server Actions |
-| AI Engine   | Genkit + Google Generative AI |
-| APIs        | Weather API, Location API |
-| Database    | Firebase / MongoDB (Optional) |
-| Deployment  | Vercel |
-| Cloud       | AWS Free Tier (Optional) |
-
----
-
-## 📂 Project Structure
-
-AGRI-ASSIST/
-│
-├── src/
-
-│ ├── app/ # Pages and layouts
-
-│ ├── components/ # Reusable UI components
-
-│ ├── ai/ # AI workflows (crop, soil, disease, weather
-)
-│ ├── hooks/ # Custom React hooks
-
-│ ├── lib/ # Utility and helper functions
-│
-├── public/ # Static assets (icons, images)
-
-├── docs/ # Project documentation
-
-├── package.json # Dependencies and scripts
-
-├── next.config.ts # Next.js configuration
-
-└── README.md # Project documentation
-
-
----
-
-## ⚙️ Installation & Setup
-
-Clone the repository:
+Requirements: Node.js and npm.
 
 ```bash
-git clone https://github.com/Rayyankhaan/AGRI-ASSIST
+git clone https://github.com/Rayyankhaan/AGRI-ASSIST.git
 cd AGRI-ASSIST
-Install dependencies:
-
 npm install
-Run development server:
+```
 
+Configure the environment required by the Genkit Google AI integration, then run:
+
+```bash
 npm run dev
-Now open:
+```
 
-http://localhost:3000
-Live project link : https://agri-assist-pied.vercel.app/
+The development script uses port 9002. Open http://localhost:9002.
+
+## Useful scripts
+
+- npm run dev — start the Next.js development server
+- npm run genkit:dev — start the Genkit development flow environment
+- npm run genkit:watch — start Genkit with file watching
+- npm run build — create a production build
+- npm run start — run the production server
+- npm run typecheck — run TypeScript checks
+
+## Project structure
+
+- src/app — Next.js routes and layouts
+- src/ai/flows — crop, fertilizer, disease, soil, and weather AI flows
+- src/ai/genkit.ts — Genkit configuration
+- src/components/app — application forms and result components
+- src/components/ui — reusable interface components
+- docs — project documentation
+
+## Configuration and safety
+
+Do not commit API keys or populated environment files. Review generated recommendations, especially those involving plant disease, fertilizer quantities, and weather-sensitive actions. This project does not replace local agronomy expertise.
