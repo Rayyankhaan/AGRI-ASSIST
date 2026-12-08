@@ -2,7 +2,7 @@
 
 **AI-assisted agricultural guidance for smarter farming decisions.**
 
-AGRI-ASSIST is a farmer-focused web application that brings crop recommendations, fertilizer guidance, plant disease detection, soil insights, and weather information into one place. that brings crop recommendations, fertilizer guidance, plant disease detection, soil insights, and weather information into one farmer-focused web application.
+AGRI-ASSIST is a farmer-focused web application that brings crop recommendations, fertilizer guidance, plant disease detection, soil insights, and weather information into one place.
 
 ---
 
