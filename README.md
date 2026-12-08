@@ -1,3 +1,4 @@
+An AI-powered agriculture assistant helping farmers with crop recommendations, farming insights, and smart agricultural solutions.
 # 🌱 AGRI-ASSIST
 
 An AI-assisted agriculture guidance platform that brings crop recommendations, fertilizer guidance, plant disease detection, soil insights, and weather information into one farmer-focused web application.
