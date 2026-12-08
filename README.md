@@ -1,7 +1,8 @@
-An AI-powered agriculture assistant helping farmers with crop recommendations, farming insights, and smart agricultural solutions.
 # 🌱 AGRI-ASSIST
 
-An AI-assisted agriculture guidance platform that brings crop recommendations, fertilizer guidance, plant disease detection, soil insights, and weather information into one farmer-focused web application.
+**AI-assisted agricultural guidance for smarter farming decisions.**
+
+AGRI-ASSIST is a farmer-focused web application that brings crop recommendations, fertilizer guidance, plant disease detection, soil insights, and weather information into one place. that brings crop recommendations, fertilizer guidance, plant disease detection, soil insights, and weather information into one farmer-focused web application.
 
 ---
 
@@ -75,7 +76,7 @@ npm install
 
 ### 3. Configure environment
 
-Add the credentials and configuration required by the Google AI / Genkit integration to your local environment. Keep secrets out of source control.
+Create a local `.env.local` file and add the credentials required by the Google AI / Genkit integration (including `GEMINI_API_KEY` if used by your configured provider). Never commit `.env`, `.env.local`, or any populated environment file. The repository `.gitignore` excludes `.env*` files; keep the example template free of real credentials.
 
 ### 4. Start the development server
 
